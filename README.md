@@ -1,5 +1,7 @@
 # @git-stunts/trailer-codec
 
+[![GitHub stars](https://img.shields.io/github/stars/git-stunts/trailer-codec?style=social)](https://github.com/git-stunts/trailer-codec) If @git-stunts/trailer-codec is useful to you, a star on GitHub helps other people find it.
+
 [![npm version](https://img.shields.io/npm/v/@git-stunts/trailer-codec.svg)](https://www.npmjs.com/package/@git-stunts/trailer-codec)
 [![License](https://img.shields.io/npm/l/@git-stunts/trailer-codec.svg)](LICENSE)
 [![CI](https://github.com/git-stunts/trailer-codec/actions/workflows/ci.yml/badge.svg)](https://github.com/git-stunts/trailer-codec/actions/workflows/ci.yml)
